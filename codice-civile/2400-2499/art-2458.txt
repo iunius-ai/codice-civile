@@ -1,5 +1,3 @@
 Art. 2458.
-(Societa' con partecipazione dello Stato o di enti pubblici).
-Se lo Stato o gli enti pubblici hanno partecipazioni in una societa' per azioni, l'atto costitutivo puo' ad essi conferire la facolta' di nominare uno o piu' amministratori o sindaci.
-Gli amministratori e i sindaci nominati a norma del comma precedente possono essere revocati soltanto dagli enti che li hanno nominati.
-Essi hanno i diritti e gli obblighi dei membri nominati dall'assemblea.
+(Cessazione dall'ufficio di tutti i soci amministratori). In caso di cessazione dall'ufficio di tutti gli amministratori, la societa' si scioglie se nel termine di centottanta giorni non si e' provveduto alla loro sostituzione e i sostituti non hanno accettato la carica.
+Per questo periodo il collegio sindacale nomina un amministratore provvisorio per il compimento degli atti di ordinaria amministrazione. L'amministratore provvisorio non assume la qualita' di socio accomandatario.
